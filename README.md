@@ -1,73 +1,104 @@
-# React + TypeScript + Vite
+# Telegram Mini App для креатора
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 **MVP платформы монетизации контента в Telegram**
 
-Currently, two official plugins are available:
+## 📋 О проекте
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Полнофункциональная Telegram Mini App для креаторов с системой подписок и монетизации контента.
 
-## React Compiler
+## ✨ Функционал
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🏠 Основные страницы
+- **Главная** - статистика, быстрые действия, приветствие
+- **Контент** - каталог материалов с фильтрацией по тарифам
+- **Тарифы** - три уровня подписки (Free/Premium/VIP)
+- **Профиль** - личные данные, история платежей
 
-## Expanding the ESLint configuration
+### 🔐 Система доступа
+- Бесплатный контент для всех
+- Premium материалы для подписчиков
+- VIP эксклюзивный контент
+- Lock overlay для закрытого контента
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🎨 UI/UX
+- Адаптивный дизайн для Telegram
+- Dark/Light тема (автоматическая)
+- Плавные анимации
+- Интуитивная навигация
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠 Технологический стек
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Frontend**: React 18.3 + TypeScript
+- **Build tool**: Vite 5+
+- **Styling**: Tailwind CSS 3.4
+- **Routing**: React Router 6+
+- **State**: Zustand
+- **Icons**: Lucide React
+- **Telegram**: Telegram WebApp SDK
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Быстрый старт
+
+```bash
+# Клонирование репозитория
+git clone https://github.com/YOUR_USERNAME/creator-mini-app.git
+cd creator-mini-app
+
+# Установка зависимостей
+npm install
+
+# Запуск dev сервера
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📱 Демонстрация
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Приложение запущено на `http://localhost:5173`
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 🎯 Ключевые возможности для демонстрации
+
+1. **Навигация** - нижнее меню с 4 разделами
+2. **Фильтрация контента** - по уровням доступа
+3. **Система подписок** - понятная тарификация
+4. **Профиль пользователя** - статистика и история
+5. **Telegram интеграция** - нативный UX
+
+## 📁 Структура проекта
+
 ```
+src/
+├── components/          # UI компоненты
+│   ├── Layout/         # Шапка, навигация, контейнер
+│   ├── ContentCard.tsx # Карточка контента
+│   ├── SubscriptionCard.tsx # Карточка тарифа
+│   └── ...
+├── pages/              # Страницы приложения
+├── store/              # Zustand stores
+├── utils/              # Утилиты и Telegram helpers
+├── types/              # TypeScript интерфейсы
+└── styles/             # Глобальные стили
+```
+
+## 🎯 Для клиентов
+
+Этот MVP демонстрирует:
+- ✅ Готовую архитектуру Telegram Mini App
+- ✅ Систему монетизации контента
+- ✅ Пользовательский опыт
+- ✅ Технологический стек
+- ✅ Возможности кастомизации
+
+## 🔄 Дальнейшее развитие
+
+- [ ] Backend интеграция
+- [ ] Реальные платежи
+- [ ] Пуш-уведомления
+- [ ] Аналитика и статистика
+- [ ] Админ панель
+
+## 📄 Лицензия
+
+MIT License
+
+---
+
+🚀 **Готово к демонстрации клиентам!**

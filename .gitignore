@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Travel project (exclude from this repo)
+eto-travel-mcp/
